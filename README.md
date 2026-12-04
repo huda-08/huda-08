@@ -6,6 +6,6 @@ ECE student at MES College of Engineering, Kuttippuram (2025–2029)
 - 🌐 Learning web development (HTML, CSS)
 - 📚 Preparing for GATE ECE
 - 🌱 Currently learning: HTML/CSS and Arduino basics
-- 👤 Memeber of IEDC
+- 👤 Member of IEDC
 
 📫 Reach me: kfathimahuda@gmail.com | [LinkedIn](https://www.linkedin.com/in/fathima-huda-b958bb2a5)
